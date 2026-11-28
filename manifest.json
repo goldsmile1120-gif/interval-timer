@@ -1,0 +1,15 @@
+{
+  "name": "间歇计时",
+  "short_name": "间歇计时",
+  "description": "运动 30 秒、停顿 5 秒循环的间歇训练计时器",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
